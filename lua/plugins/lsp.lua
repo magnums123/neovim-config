@@ -8,7 +8,7 @@ return {
       -- C / C++
       vim.lsp.config("clangd", {
         cmd = {
-          "/data/data/com.termux/files/usr/bin/clangd",
+          "clangd",
           "--background-index",
           "--clang-tidy",
           "--completion-style=detailed",
@@ -25,7 +25,7 @@ return {
       -- CMake
       vim.lsp.config("cmake", {
         cmd = {
-          "/data/data/com.termux/files/usr/bin/cmake-language-server",
+          "cmake-language-server",
         },
 
         filetypes = { "cmake" },
